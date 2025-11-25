@@ -1,0 +1,18 @@
+{
+	"folders": [
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"iostream": "cpp",
+			"vector": "cpp"
+		},
+		"editor.fontFamily": "cascadia mono,'Courier New',monospace",
+		"editor.fontSize": 18,
+		"terminal.integrated.defaultProfile.windows": null,
+		"files.autoSave": "onFocusChange",
+		"files.encoding": "gb2312"
+	}
+}

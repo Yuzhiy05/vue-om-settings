@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"editor.fontFamily": "cascadia mono,'Courier New',monospace",
+		"editor.fontSize": 18,
+		"terminal.integrated.defaultProfile.windows": null,
+		"files.autoSave": "onFocusChange",
+		"files.encoding": "utf8"
+	}
+}

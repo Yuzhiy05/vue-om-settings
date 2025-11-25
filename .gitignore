@@ -34,3 +34,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+Client/
+!Clinet/.vscode
+!.Client.code-workspace
+
+!Server/.vscode
+!Server.code-workspace
+
+scripts/captcha.*
